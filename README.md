@@ -1,1 +1,1 @@
-zeroclip clipping software, ai coded btw.
+zeroclip clipping software, created by Gemini.
